@@ -22,3 +22,13 @@ Example:
 * Written in C++.
 * Core parser definitions are based on parser_definitions.hpp.
 * The AST structure and search operations are built to meet the project's performance benchmarks.
+
+Workflow
+
+cmake -B build && cmake --build build -j
+This command also builds the test cases (in build/tests) and benchmarks (in build/bench)
+
+Run tests by executing the according executables, or by executing this bash-onliner:
+
+find build/tests/* -prune -type f -executable '(' -exec {} ';' -or -quit ')'
+If you want to build with checks for out of bounds error and undefined behaviour (very useful while debugging), you can check the tests/CMakeLists.txt file for how to do that.

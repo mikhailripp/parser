@@ -1,0 +1,10 @@
+build*/
+.cache
+profile.json.gz
+.idea/
+
+cmake-build-debug/
+cmake-build-release/
+
+callgrind.out.*
+tmp.txt
